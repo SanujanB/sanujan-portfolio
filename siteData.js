@@ -1,11 +1,14 @@
-// Edit this file to update the portfolio. Local asset paths start inside public/.
+// Edit this file to update the portfolio. Local paths are relative to index.html.
 window.portfolioData = {
   name: "Sanujan Baskaran",
   role: "Cyber Security Undergraduate",
   school: "SLIIT",
   summary: "I’m a third-year Cyber Security undergraduate at SLIIT seeking a cybersecurity internship. I identify web application risks, recommend fixes for issues such as insecure password storage, and test who can reach sensitive systems on a simulated banking network.",
-  location: "Dehiwala, Colombo, Sri Lanka",
+  intro: "I test network access controls, map application risks and build TCP servers. I’m looking for a cybersecurity internship.",
+  focus: ["Network defence", "Threat modelling", "Security operations"],
+  heroPhoto: "media/hero-portrait.webp",
   photo: "profile.jpg",
+  aboutPhoto: "about-photo.jpg",
   photoFocus: "50% 90%",
   photoZoom: 1.26,
   cv: "Sanujan_Baskaran_CV.pdf",
@@ -17,16 +20,17 @@ window.portfolioData = {
     linkedinLabel: "Sanujan_Baskaran",
     github: "https://github.com/SanujanB",
     githubLabel: "SanujanB",
-    whatsapp: "94755742616",
     facebook: "https://www.facebook.com/share/19ipjkgimD/",
-    instagram: "https://www.instagram.com/shanu.b__?knvt=MWNxN3UxaTNyOXhoaw==",
-    portfolio: "", // The address of your own published portfolio, when available.
+    instagram: "https://www.instagram.com/shanu.b__/",
+    portfolio: "https://sanujan-baskaran-security.perkydisc10.chatgpt.site/",
   },
 
   // Each card has its own repository URL. An empty value hides the link.
   projects: [
     {
       id: "nodegoat",
+      reportImage: "projects/nodegoat-map.webp",
+      imageAlt: "NodeGoat data-flow diagram from the project report, showing the browser, Express application and MongoDB.",
       category: "Application security",
       projectType: "Group project",
       year: "2026",
@@ -44,6 +48,8 @@ window.portfolioData = {
     },
     {
       id: "banking-network",
+      reportImage: "projects/banking-topology.webp",
+      imageAlt: "Cisco Packet Tracer topology from the banking network report, showing branch and headquarters devices.",
       category: "Network security",
       projectType: "Group project",
       year: "2026",
@@ -60,6 +66,8 @@ window.portfolioData = {
     },
     {
       id: "ciphernest",
+      reportImage: "projects/ciphernest-architecture.webp",
+      imageAlt: "CipherNest architecture diagram from the project report, showing the CTF platform and challenge containers.",
       category: "CTF challenge design",
       projectType: "Group project",
       year: "2026",
@@ -77,8 +85,10 @@ window.portfolioData = {
     },
     {
       id: "tcp-game-chat",
+      reportImage: "projects/tcp-chat-log.webp",
+      imageAlt: "Kali Linux terminal from the TCP project, showing the chat server recording client connections and messages.",
       category: "Network programming",
-      projectType: "Group project",
+      projectType: "Individual project",
       year: "2026",
       title: "TCP Game and Chat Servers",
       description: "I built a multiplayer maths game server and a multithreaded chat server using TCP sockets in C on Kali Linux.",
@@ -122,7 +132,7 @@ window.portfolioData = {
     {
       title: "Engineering tools",
       items: [
-        { name: "React", icon: "react", use: "This portfolio uses React components for its project cards. Selecting a tool updates the description on the page." },
+        { name: "React", icon: "react", use: "React is a JavaScript library for building interfaces from reusable components." },
         { name: "Node.js", icon: "nodejs", use: "Node.js runs JavaScript on the server. In a web application, it can receive a browser request, read from a database and send a response." },
         { name: "Spring Boot", icon: "springboot", use: "Spring Boot helps build and run Java applications. A web service can expose an endpoint that returns data to a client." },
         { name: "Maven", icon: "maven", use: "Maven reads a Java project's pom.xml to resolve dependencies, run tests and package the application." },

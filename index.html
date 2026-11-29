@@ -1,17 +1,94 @@
 <!doctype html>
-<html lang="en" class="dark">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Sanujan Baskaran’s cybersecurity portfolio at SLIIT, featuring threat modelling, network access controls, CTF design and TCP servers.">
-    <meta name="theme-color" content="#0a1010">
-    <link rel="icon" href="data:,">
-    <title>Sanujan Baskaran | Cyber Security Portfolio</title>
-    <script type="module" crossorigin src="./assets/index-BZPqYzY8.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-ClgzO3yI.css">
-  </head>
-  <body>
-    <div id="root"></div>
-    <script src="./siteData.js"></script>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070304">
+  <meta name="description" content="Sanujan Baskaran’s cybersecurity portfolio. Network defence, application security and systems programming projects at SLIIT.">
+  <title>Sanujan Baskaran · Cybersecurity Portfolio</title>
+  <link rel="icon" href="media/monogram.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/sora-latin.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="layout.css">
+  <script defer src="siteData.js"></script>
+  <script defer src="vendor/qrcode.js"></script>
+  <script defer src="portfolio.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="load" hidden aria-hidden="true"><div><div id="pct">0</div><p>Sanujan Baskaran · Portfolio</p><div class="bar"><i id="bi"></i></div></div></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <header class="mast">
+    <a href="#home" class="wordmark" aria-label="Sanujan Baskaran, home"><span>S</span>ANUJAN<span>.</span></a>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="#projects">Projects</a><a href="#about">About</a><a href="#tools">Tools</a><a href="#certs">Certificates</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="pill nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+  </header>
+  <main id="main">
+    <section id="home" aria-labelledby="nm">
+      <div class="atmosphere" aria-hidden="true"><video id="ambient-film" muted loop playsinline preload="none" poster="media/crimson-atmosphere.webp" data-src="media/crimson-atmosphere.mp4"></video></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="availability"><i aria-hidden="true"></i> Open to cybersecurity internships</p>
+          <p class="role" id="rl">Cyber Security Undergraduate · SLIIT</p>
+          <h1 id="nm">Sanujan <span>Baskaran</span></h1>
+          <p class="focus-line"><b aria-hidden="true">›</b> <span id="focus-label" aria-hidden="true">Network defence</span><span class="sr-only">Network defence, threat modelling and security operations</span></p>
+          <p class="lead" id="sm">I test network access controls, map application risks and build TCP servers. I’m looking for a cybersecurity internship.</p>
+          <div class="btns" id="hb">
+            <a class="pill primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+            <a class="pill ghost" id="cv" href="Sanujan_Baskaran_CV.pdf" download>Download CV <span data-icon="download"></span></a>
+            <a class="social-text" id="hero-linkedin" href="https://www.linkedin.com/in/sanub09" target="_blank" rel="noreferrer"><span data-icon="linkedin"></span>LinkedIn</a>
+          </div>
+        </div>
+        <div class="portrait-stage">
+          <div class="frame" id="fr"><img id="portrait" src="media/hero-portrait.webp" alt="Sanujan Baskaran" width="960" height="1180" fetchpriority="high"></div>
+        </div>
+      </div>
+      <button type="button" class="motion-switch" id="motion-toggle" aria-pressed="false" aria-label="Pause background motion"><span data-icon="pause"></span><span id="motion-label">Pause motion</span></button>
+    </section>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-head"><h2 id="projects-title">Selected projects<span>.</span></h2><p>Academic work in application security, network defence and systems programming.</p></div>
+      <div class="grid" id="pj"></div>
+    </section>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-head"><h2 id="about-title">About me<span>.</span></h2></div>
+      <div class="about"><div class="about-text"><p id="bio"></p><div id="education"></div></div><figure class="hang"><div><img id="about-photo" src="about-photo.jpg" alt="Sanujan Baskaran" width="960" height="1280" loading="lazy"></div></figure></div>
+      <div class="rows" id="sk"></div>
+    </section>
+    <section class="section" id="tools" aria-labelledby="tools-title">
+      <div class="section-head"><h2 id="tools-title">Tools &amp; knowledge<span>.</span></h2><p>Select a tool to explore its use.</p></div>
+      <div id="tg"></div>
+    </section>
+    <section class="section" id="certs" aria-labelledby="certs-title">
+      <div class="section-head"><h2 id="certs-title">Certificates<span>.</span></h2></div>
+      <div id="ct" class="certs"></div>
+    </section>
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="section-head"><h2 id="contact-title">Get in touch<span>.</span></h2></div>
+      <div class="contact-grid">
+        <div class="glass contact-panel"><h3>Direct enquiries</h3><p>For internship opportunities and project collaborations.</p>
+          <div class="direct-links" id="direct-links"></div>
+          <h3 class="qr-title">Scan to connect</h3><div class="qr-list" id="qr-list"></div>
+        </div>
+        <form class="glass message-panel" id="message-form">
+          <h3>Write to me</h3>
+          <label for="visitor">Your name</label><input id="visitor" autocomplete="name" required maxlength="120">
+          <label for="message">Your message</label><textarea id="message" placeholder="Tell me about the role or project" required maxlength="2200"></textarea>
+          <button class="pill" type="submit">Open email draft <span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+      <nav class="social-row" id="social-row" aria-label="Social profiles"></nav>
+    </section>
+  </main>
+  <footer><strong>Sanujan Baskaran</strong><a href="#home">Back to top ↑</a></footer>
+  <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-top"><h2 id="viewer-title"></h2><button type="button" id="close-viewer" aria-label="Close project preview">×</button></div>
+    <div class="viewer-actions"><button id="show-film" type="button" aria-pressed="true">Motion preview</button><button id="show-image" type="button" aria-pressed="false">Report image</button></div>
+    <video id="project-film" playsinline muted controls loop preload="none" aria-label="Project motion preview"></video>
+    <div class="report-view" id="report-view" hidden><img id="report-image" alt=""><a id="full-image" href="#projects" target="_blank" rel="noreferrer">Open full-size image ↗</a></div>
+  </dialog>
+  <noscript><p class="no-script">Enable JavaScript to explore project images and interactive tools. <a href="Sanujan_Baskaran_CV.pdf">Read Sanujan’s CV</a>.</p></noscript>
+</body>
 </html>
