@@ -330,6 +330,21 @@ for (const label of ["GitHub","LinkedIn","Instagram","Facebook"]) {
   link.prepend(icon(key));
   byId("social-row").append(link);
 }
+ for (const [label,href] of [["LinkedIn",links.linkedin],["GitHub",links.github]]) {
+  if (!href) continue;
+  const link = anchor(href,"","qr-card",true);
+  if (typeof qrcode === "function") {
+    const code = qrcode(0,"M");
+    code.addData(href);
+    code.make();
+    const image = element("img");
+    image.src = code.createDataURL(4,16);
+    image.alt = label + " QR code";
+    link.append(image);
+  }
+  link.append(element("span","",label));
+  byId("qr-list").append(link);
+ }
 byId("message-form").addEventListener("submit",event => {
   event.preventDefault();
   const subject = "Portfolio enquiry from " + byId("visitor").value.trim();
