@@ -330,7 +330,7 @@ for (const label of ["GitHub","LinkedIn","Instagram","Facebook"]) {
   link.prepend(icon(key));
   byId("social-row").append(link);
 }
- for (const [label, href] of [
+for (const [label, href] of [
   ["LinkedIn", links.linkedin],
   ["GitHub", links.github]
 ]) {
@@ -352,9 +352,6 @@ for (const label of ["GitHub","LinkedIn","Instagram","Facebook"]) {
   link.append(element("span", "", label));
   byId("qr-list").append(link);
 }
-  link.append(element("span","",label));
-  byId("qr-list").append(link);
- }
 byId("message-form").addEventListener("submit",event => {
   event.preventDefault();
   const subject = "Portfolio enquiry from " + byId("visitor").value.trim();
