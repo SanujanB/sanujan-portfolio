@@ -330,7 +330,7 @@ for (const label of ["GitHub","LinkedIn","Instagram","Facebook"]) {
   link.prepend(icon(key));
   byId("social-row").append(link);
 }
-for (const [label,href] of [["Portfolio",links.portfolio],["LinkedIn",links.linkedin],["GitHub",links.github]]) {
+for (const [label,href] of [["LinkedIn",links.linkedin],["GitHub",links.github]]) {
   if (!href) continue;
   const link = anchor(href,"","qr-card",true);
   if (typeof qrcode === "function") {
