@@ -11,8 +11,8 @@
   <link rel="stylesheet" href="theme.css">
   <link rel="stylesheet" href="layout.css">
   <script defer src="siteData.js"></script>
-  <script defer src="portfolio.js"></script>
   <script defer src="vendor/qrcode.js"></script>
+  <script defer src="portfolio.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -68,16 +68,11 @@
     <section class="section" id="contact" aria-labelledby="contact-title">
       <div class="section-head"><h2 id="contact-title">Get in touch<span>.</span></h2></div>
       <div class="contact-grid">
-  <div class="glass contact-panel">
-    <h3>Direct enquiries</h3>
-    <p>For internship opportunities and project collaborations.</p>
-    <div class="direct-links" id="direct-links"></div>
-    <div class="qr-section">
-      <h3 class="qr-title">Scan to connect</h3>
-      <div class="qr-list" id="qr-list"></div>
-     </div>
-    </div>
-      <form class="glass message-panel" id="message-form">
+        <div class="glass contact-panel"><h3>Direct enquiries</h3><p>For internship opportunities and project collaborations.</p>
+          <div class="direct-links" id="direct-links"></div>
+          <h3 class="qr-title">Scan to connect</h3><div class="qr-list" id="qr-list"></div>
+        </div>
+        <form class="glass message-panel" id="message-form">
           <h3>Write to me</h3>
           <label for="visitor">Your name</label><input id="visitor" autocomplete="name" required maxlength="120">
           <label for="message">Your message</label><textarea id="message" placeholder="Tell me about the role or project" required maxlength="2200"></textarea>
