@@ -268,8 +268,6 @@ function skillRows(items) {
   }
 }
 skillRows(data.skills);
-byId("sk").append(element("h3","","Current studies"));
-skillRows(data.knowledge);
 let activeTool;
 for (const [n,group] of data.toolGroups.entries()) {
   const box = element("div","tool-group");
