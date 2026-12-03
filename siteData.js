@@ -102,6 +102,27 @@ window.portfolioData = {
       githubUrl: "https://github.com/SanujanB/IE2102_GameServer_Submission",
       githubLabel: "Game server repository",
     },
+    {
+      id: "sentinel-desk",
+      thumbnail: "https://raw.githubusercontent.com/SanujanB/sentinel-desk-wazuh-mini-soc-dashboard/main/docs/screenshots/01-overview.png",
+      reportImage: "https://raw.githubusercontent.com/SanujanB/sentinel-desk-wazuh-mini-soc-dashboard/main/docs/screenshots/01-overview.png",
+      imageAlt: "Sentinel Desk Wazuh Mini SOC Dashboard showing historical alert summaries and security event analysis.",
+      category: "Security operations",
+      projectType: "Individual project",
+      year: "2026",
+      title: "Sentinel Desk – Wazuh Mini SOC Dashboard",
+      description: "I built a lightweight dashboard to review 927 historical alerts exported from a Wazuh Manager, with severity filters, endpoint search and MITRE ATT&CK coverage.",
+      tags: ["Wazuh", "Python", "MITRE ATT&CK", "SOC"],
+      visual: "alert-triage",
+      detailsLabel: "Dashboard features",
+      methodLabel: "Alert analysis",
+      method: "I used a Python exporter to prepare a reviewed, sanitized public dataset from exported Wazuh alert records, then displayed the events in a browser-based dashboard.",
+      learningLabel: "Triage and limitations",
+      learning: "I added severity and endpoint filters, alert details and MITRE ATT&CK technique coverage. The published dashboard is a static view of historical alerts, not a live monitoring feed.",
+      githubUrl: "https://github.com/SanujanB/sentinel-desk-wazuh-mini-soc-dashboard",
+      githubLabel: "GitHub repository",
+      liveUrl: "https://sanujanb.github.io/sentinel-desk-wazuh-mini-soc-dashboard/"
+    },
   ],
 
   toolGroups: [
