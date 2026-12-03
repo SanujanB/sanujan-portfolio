@@ -145,7 +145,7 @@ window.portfolioData = {
         { name: "Windows Event Logs & Sysmon", icon: "windows", use: "I used Windows endpoint security events and Sysmon telemetry as sources of security events for the Wazuh lab." },
         { name: "Python", icon: "python", use: "I wrote a Python exporter to process Wazuh alert records and prepare a sanitized dataset for the dashboard." },
         { name: "JavaScript, HTML & CSS", icon: "javascript", use: "I used browser technologies to build the Sentinel Desk interface, including alert filters, endpoint search and alert details." },
-        { name: "MITRE ATT&CK", icon: "shield", use: "I displayed MITRE ATT&CK technique information from the historical alert dataset to support security event review." },
+        { name: "MITRE ATT&CK", icon: "mitre-attack", use: "I displayed MITRE ATT&CK technique information from the historical alert dataset to support security event review." },
         { name: "GitHub Pages", icon: "github", use: "I published the static Sentinel Desk dashboard using GitHub Pages. It displays historical exported alerts and is not a live monitoring feed." },
       ],
     },
