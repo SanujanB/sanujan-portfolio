@@ -186,10 +186,6 @@ window.portfolioData = {
     { label: "Databases", topics: ["MySQL"] },
   ],
 
-  knowledge: [
-    { label: "Networking foundations", topics: ["VLANs", "the TCP handshake", "Linux permissions"] },
-    { label: "Further study", topics: ["Dynamic ARP Inspection", "FTP traffic analysis", "deleted file recovery", "session management", "bcrypt", "principal component analysis (PCA)"] },
-  ],
 
   education: {
     institution: "Sri Lanka Institute of Information Technology (SLIIT)",
