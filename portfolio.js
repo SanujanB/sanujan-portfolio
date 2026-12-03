@@ -218,7 +218,7 @@ function projectCard(project) {
   const imageButton = button("","project-media");
   imageButton.setAttribute("aria-label","Enlarge " + project.title + " report image");
   const image = element("img");
-  image.src = "media/" + project.id + ".webp";
+  image.src = project.thumbnail || ("media/" + project.id + ".webp");
   image.width = 1000;
   image.height = 490;
   image.alt = project.imageAlt;
@@ -252,6 +252,7 @@ function projectCard(project) {
   controls.append(detailToggle,play);
   body.append(tags,controls,detail);
   if (project.githubUrl) body.append(anchor(project.githubUrl,(project.githubLabel || "GitHub repository")+" ↗","project-github",true));
+  if (project.liveUrl) body.append(anchor(project.liveUrl,"Live dashboard ↗","project-github",true));
   card.append(imageButton,body);
   return card;
 }
